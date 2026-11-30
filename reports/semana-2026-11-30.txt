@@ -1,0 +1,95 @@
+📆 PLAN SEMANAL — semana del 30/11 al 04/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 30/11 03:48
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +3.9
+🟡 CHF +2.5 · GBP +1.4 · AUD +0.9 · JPY +0.3
+🟠 EUR -3.0
+🔴 CAD -5.3 · NZD -6.2
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · Empleo (NFP) 165K vs pron 65K ✅
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   CAD: PIB Lun 08:30 ↓ ⚡ · Inflación (IPC) 1.8% vs pron 1.9% ❌
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. USDCAD → COMPRA · fuerte · calidad A
+   🟢 USD +3.9 vs 🔴 CAD -5.3
+   13:30 GMT USD Empleo (NFP): mayor que el consenso → COMPRA · menor → VENTA
+   13:30 GMT CAD Cambio en empleo: mayor que el consenso → VENTA · menor → COMPRA
+2. NZDUSD → VENTA · fuerte
+   🔴 NZD -6.2 vs 🟢 USD +3.9
+3. EURUSD → VENTA · fuerte
+   🟠 EUR -3.0 vs 🟢 USD +3.9
+4. EURJPY → VENTA · moderada
+   🟠 EUR -3.0 vs 🟡 JPY +0.3
+5. GBPUSD → VENTA · moderada
+   🟡 GBP +1.4 vs 🟢 USD +3.9
+6. EURGBP → VENTA · moderada
+   🟠 EUR -3.0 vs 🟡 GBP +1.4
+Sin dirección clara: USDJPY, AUDUSD, USDCHF, AUDJPY, GBPAUD, GBPJPY
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 26/11 03:46:
+Divisas:
+   🟢→🟡 JPY +7.4 → +0.3 (datos por venir -3.1; mercado (VIX/bonos/petróleo) -2.8)
+   🟢→🟡 CHF +6.4 → +2.5 (mercado (VIX/bonos/petróleo) -2.0; datos por venir -1.7)
+   🟠→🟠 EUR -0.7 → -3.0 (datos publicados -1.5; mercado (VIX/bonos/petróleo) -0.8)
+   🟡→🟢 USD +2.6 → +3.9 (mercado (VIX/bonos/petróleo) +3.4; datos por venir -2.2)
+   🔴→🔴 CAD -4.2 → -5.3 (datos por venir -1.2)
+Pares:
+   USDJPY: BAJISTA -4.1 → SIN DIRECCIÓN +1.9 (débil)
+   AUDJPY: BAJISTA -5.1 → SIN DIRECCIÓN +0.8 (débil)
+   GBPJPY: BAJISTA -5.1 → SIN DIRECCIÓN +0.3 (débil)
+   EURJPY: BAJISTA -7.6 → BAJISTA -2.8 (moderada)
+   USDCHF: BAJISTA -3.0 → SIN DIRECCIÓN +1.4 (débil)
+   USDCAD: ALCISTA +3.8 → ALCISTA +6.3 (fuerte)
+   EURUSD: BAJISTA -3.0 → BAJISTA -5.1 (fuerte)
+   GBPUSD: SIN DIRECCIÓN -1.2 → BAJISTA -2.6 (moderada)
+   EURGBP: SIN DIRECCIÓN -1.8 → BAJISTA -2.5 (moderada)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 23.3 (-2.1%) — nerviosismo → favorece USD, JPY y CHF
+🏦 Bono EE. UU. 10A 4.94% (+9 pb hoy · -12 en 5 d) · curva 10A–3M +0.78 → apoya al USD
+   5A 4.75% (+9 pb) · 30A 5.32% (+9 pb)
+💵 Índice dólar DXY 104.17 (+0.15%)
+🛢 Petróleo WTI 83.9 (+1.0%) · Brent 91.8 (-3.9%) → sin cambio relevante
+🌍 Tensión geopolítica alta:
+   🔻 Blaze at Hong Kong warehouse triggers probe and inspections
+   📰 Why Spain's election is so important
+   🔻 Harsh winter in Europe could drive energy prices 'even higher', agency boss warns
+   🔻 Faisal Islam: Why Trump's new tariffs are less of a threat
+
+━━━ 🧭 TEMAS DE LA SEMANA ━━━
+   CPIs: CHF (Mié)
+   Empleo: CAD (Vie) · USD (Vie)
+   Bonos: US10A 4.94% (-12 pb en 5 d)
+   Crudo: WTI 83.9 (-0.1% en 5 d) ↓
+   VIX: 23.3 (-12.4% en 5 d)
+
+━━━ 🗓 AGENDA POR DÍA (días en GMT) ━━━
+LUNES 30/11
+🔶 08:30 COL (13:30 GMT) · CAD PIB (cons -0.1% · prev 0.0%)
+
+MARTES 01/12
+🔶 03:15 COL (08:15 GMT) · AUD Discurso de banco central (cons - · prev -)
+🔹 05:00 COL (10:00 GMT) · EUR Inflación subyacente (IPC core) (cons 2.6% · prev 2.5%)
+🔹 05:00 COL (10:00 GMT) · EUR Inflación (IPC) (cons 3.8% · prev 4.0%)
+
+MIÉRCOLES 02/12
+🔶 19:30 COL (00:30 GMT) · AUD PIB (cons 0.5% · prev 0.4%)
+⭐ 02:30 COL (07:30 GMT) · CHF Inflación (IPC) (cons -0.3% · prev 0.2%)
+
+VIERNES 04/12
+⭐ 08:30 COL (13:30 GMT) · USD Empleo (NFP) (cons 92K · prev 165K)
+⭐ 08:30 COL (13:30 GMT) · CAD Cambio en empleo (cons 20.3K · prev -4.7K)
+⭐ 08:30 COL (13:30 GMT) · CAD Tasa de desempleo (cons 6.7% · prev 6.7%)
+⭐ 08:30 COL (13:30 GMT) · USD Tasa de desempleo (cons 4.1% · prev 4.1%)
+🔶 08:30 COL (13:30 GMT) · USD Average Hourly Earnings m/m (cons 0.3% · prev 0.4%)
+
+📒 Registro: 69 setups cerrados · acierto 41% · +0.06R promedio.
+⚙️ Fuentes: calendario: ✅ 13 eventos relevantes | ForexFactory (dato real): ✅ historial: 609 datos reales leídos (1 nuevos) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 72 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
