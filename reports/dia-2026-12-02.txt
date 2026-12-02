@@ -1,0 +1,62 @@
+📋 PLAN DEL DÍA — JUEVES 03/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 02/12 16:55
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +4.8
+🟡 CHF +2.6 · GBP +1.6 · AUD +1.1
+🟠 CAD -0.8 · JPY -1.8
+🔴 EUR -4.5 · NZD -5.4
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · Empleo (NFP) 165K vs pron 65K ✅
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. NZDUSD → VENTA · fuerte
+   🔴 NZD -5.4 vs 🟢 USD +4.8
+2. EURUSD → VENTA · fuerte
+   🔴 EUR -4.5 vs 🟢 USD +4.8
+3. AUDJPY → COMPRA · moderada
+   🟡 AUD +1.1 vs 🟠 JPY -1.8
+4. EURGBP → VENTA · moderada
+   🔴 EUR -4.5 vs 🟡 GBP +1.6
+5. GBPUSD → VENTA · moderada
+   🟡 GBP +1.6 vs 🟢 USD +4.8
+6. USDJPY → COMPRA · moderada
+   🟢 USD +4.8 vs 🟠 JPY -1.8
+Sin dirección clara: EURJPY, USDCHF, GBPAUD
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 01/12 11:30:
+Divisas:
+   🟡→🟡 CHF +0.3 → +2.6 (datos por venir +1.7; mercado (VIX/bonos/petróleo) +0.7)
+   🟡→🟡 AUD +2.5 → +1.1 (datos por venir -1.0)
+Pares:
+   AUDUSD: SIN DIRECCIÓN -1.0 → BAJISTA -2.7 (moderada)
+   AUDJPY: ALCISTA +5.0 → ALCISTA +3.3 (moderada)
+   USDCHF: ALCISTA +2.8 → SIN DIRECCIÓN +1.2 (débil)
+   USDCAD: SIN DIRECCIÓN +2.1 → ALCISTA +2.7 (moderada)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 18.4 (-4.6%) — normal
+🏦 Bono EE. UU. 10A 5.08% (+2 pb hoy · +17 en 5 d) · curva 10A–3M +0.86 → apoya al USD
+   5A 4.92% (+3 pb) · 30A 5.43% (+1 pb)
+💵 Índice dólar DXY 104.84 (+0.12%)
+🛢 Petróleo WTI 87.5 (+1.2%) · Brent 93.0 (-1.9%) → favorece al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Rubio advierte que la guerra en Ucrania corre el riesgo de extenderse a otros países
+   🔻 La embajada alemana en Kiev resulta dañada y 25 muertos en ataques rusos en Ucrania, dicen funcionarios
+   🔻 Obama y Clinton encabezan homenajes tras la muerte del inversionista multimillonario Warren Buffett a los 96 años
+   🔻 Reino Unido sancionará la 'respuesta de Rusia' al sistema satelital Starlink
+
+Sin eventos relevantes en este día: baja volatilidad esperada.
+
+📒 Registro: 70 setups cerrados · acierto 40% · +0.04R promedio.
+⚙️ Fuentes: calendario: ✅ 13 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 85 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
