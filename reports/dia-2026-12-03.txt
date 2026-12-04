@@ -1,0 +1,88 @@
+📋 PLAN DEL DÍA — VIERNES 04/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 03/12 20:22
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟡 CHF +2.9 · USD +2.2 · GBP +2.0 · AUD +0.3
+🟠 JPY -0.1 · CAD -2.0
+🔴 EUR -3.7 · NZD -5.4
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   USD: Empleo (NFP) Vie 08:30 ↓ ⚡ · PIB 4.3% vs pron 3.5% ✅
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. USDCAD → COMPRA · moderada
+   🟡 USD +2.2 vs 🟠 CAD -2.0
+2. NZDUSD → VENTA · moderada
+   🔴 NZD -5.4 vs 🟡 USD +2.2
+3. EURJPY → VENTA · moderada
+   🔴 EUR -3.7 vs 🟠 JPY -0.1
+4. EURUSD → VENTA · moderada
+   🔴 EUR -3.7 vs 🟡 USD +2.2
+5. EURGBP → VENTA · moderada
+   🔴 EUR -3.7 vs 🟡 GBP +2.0
+Sin dirección clara: GBPAUD, GBPJPY, AUDUSD, AUDJPY, USDJPY, USDCHF, GBPUSD
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 02/12 16:56:
+Divisas:
+   🟢→🟡 USD +4.8 → +2.2 (datos por venir -1.8; mercado (VIX/bonos/petróleo) -0.8)
+   🟠→🟠 JPY -1.8 → -0.1 (mercado (VIX/bonos/petróleo) +1.7)
+   🟠→🟠 CAD -0.8 → -2.0 (mercado (VIX/bonos/petróleo) -3.2; datos por venir +2.0)
+Pares:
+   GBPUSD: BAJISTA -2.8 → SIN DIRECCIÓN -0.3 (débil)
+   EURUSD: BAJISTA -5.3 → BAJISTA -2.9 (moderada)
+   AUDJPY: ALCISTA +3.3 → SIN DIRECCIÓN +0.9 (débil)
+   NZDUSD: BAJISTA -5.8 → BAJISTA -3.6 (moderada)
+   USDJPY: ALCISTA +2.8 → SIN DIRECCIÓN +0.8 (débil)
+   USDCHF: SIN DIRECCIÓN +1.2 → SIN DIRECCIÓN -0.7 (débil)
+   AUDUSD: BAJISTA -2.7 → SIN DIRECCIÓN -0.9 (débil)
+   GBPJPY: ALCISTA +2.8 → SIN DIRECCIÓN +1.5 (débil)
+   EURJPY: SIN DIRECCIÓN -2.2 → BAJISTA -3.1 (moderada)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 18.5 (+0.4%) — normal
+🏦 Bono EE. UU. 10A 5.08% (-0 pb hoy · +23 en 5 d) · curva 10A–3M +0.86 → apoya al USD
+   5A 4.92% (+0 pb) · 30A 5.42% (-1 pb)
+💵 Índice dólar DXY 105.15 (+0.30%)
+🛢 Petróleo WTI 84.4 (-3.0%) · Brent 90.2 (-5.3%) → resta apoyo al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv
+   🔻 Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack
+   🔻 Tech companies issue urgent call for advanced security over AI threat
+   🟢 Norway ousts Nobel Peace Prize chair in rare move
+
+━━━ SESIÓN NUEVA YORK (07:30–16:00 COL) ━━━
+⭐ PRIORIDAD MÁXIMA — CAD: Cambio en empleo
+   🕐 08:30 COL (13:30 GMT) · Consenso 19.2K · Previo -4.7K
+   Vigilar: Empleos creados en el mes. Junto a la tasa de desempleo forma el cuadro completo.
+   ▲ Mayor que el consenso → CAD se FORTALECE · ▼ Menor → CAD se DEBILITA
+
+⭐ PRIORIDAD MÁXIMA — CAD: Tasa de desempleo
+   🕐 08:30 COL (13:30 GMT) · Consenso 6.7% · Previo 6.7%
+   Vigilar: Salud del empleo. Más desempleo = divisa débil.
+   ▲ Mayor que el consenso → CAD se DEBILITA · ▼ Menor → CAD se FORTALECE
+
+🔶 PRIORIDAD ALTA — USD: Average Hourly Earnings m/m
+   🕐 08:30 COL (13:30 GMT) · Consenso 0.3% · Previo 0.4%
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+⭐ PRIORIDAD MÁXIMA — USD: Empleo (NFP)
+   🕐 08:30 COL (13:30 GMT) · Consenso 92K · Previo 165K
+   Vigilar: Termómetro del mercado laboral de EE. UU.; mueve al USD y al oro. Mira también salarios y revisiones del mes anterior.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+⭐ PRIORIDAD MÁXIMA — USD: Tasa de desempleo
+   🕐 08:30 COL (13:30 GMT) · Consenso 4.1% · Previo 4.1%
+   Vigilar: Salud del empleo. Más desempleo = divisa débil.
+   ▲ Mayor que el consenso → USD se DEBILITA · ▼ Menor → USD se FORTALECE
+
+📒 Registro: 70 setups cerrados · acierto 40% · +0.04R promedio.
+⚙️ Fuentes: calendario: ✅ 13 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 96 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
