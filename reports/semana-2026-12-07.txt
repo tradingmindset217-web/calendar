@@ -1,0 +1,113 @@
+📆 PLAN SEMANAL — semana del 07/12 al 11/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 07/12 03:43
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +5.3 · CHF +4.4
+🟡 JPY +1.1 · AUD +0.6 · GBP +0.4
+🟠 CAD -2.2
+🔴 NZD -3.9 · EUR -4.0
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · Empleo (NFP) 165K vs pron 65K ✅
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   NZD: titulares de riesgo -2.0 · Decisión de tasas Mar 20:00 ↑
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. EURUSD → VENTA · fuerte · calidad A
+   🔴 EUR -4.0 vs 🟢 USD +5.3
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+2. NZDUSD → VENTA · fuerte
+   🔴 NZD -3.9 vs 🟢 USD +5.3
+3. GBPUSD → VENTA · moderada
+   🟡 GBP +0.4 vs 🟢 USD +5.3
+4. EURJPY → VENTA · moderada · calidad B
+   🔴 EUR -4.0 vs 🟡 JPY +1.1
+   13:30 GMT EUR Discurso de banco central: mayor que el consenso → COMPRA · menor → VENTA
+5. USDCAD → COMPRA · moderada · calidad B
+   🟢 USD +5.3 vs 🟠 CAD -2.2
+   14:45 GMT CAD Decisión de tasas: mayor que el consenso → VENTA · menor → COMPRA
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → COMPRA · menor → VENTA
+6. AUDUSD → VENTA · moderada
+   🟡 AUD +0.6 vs 🟢 USD +5.3
+Sin dirección clara: EURGBP, GBPJPY, USDCHF, GBPAUD, AUDJPY
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 03/12 20:22:
+Divisas:
+   🟡→🟢 USD +2.2 → +5.3 (datos por venir +4.3; mercado (VIX/bonos/petróleo) -1.2)
+   🟡→🟡 GBP +2.0 → +0.4 (datos por venir -1.0; mercado (VIX/bonos/petróleo) -0.6)
+   🟡→🟢 CHF +2.9 → +4.4 (mercado (VIX/bonos/petróleo) +1.7)
+   🔴→🔴 NZD -5.4 → -3.9 (datos por venir +2.0)
+   🟠→🟡 JPY -0.1 → +1.1 (mercado (VIX/bonos/petróleo) +1.0)
+Pares:
+   GBPUSD: SIN DIRECCIÓN -0.3 → BAJISTA -4.9 (moderada)
+   EURUSD: BAJISTA -2.9 → BAJISTA -6.4 (fuerte)
+   AUDUSD: SIN DIRECCIÓN -0.9 → BAJISTA -3.7 (moderada)
+   GBPJPY: SIN DIRECCIÓN +1.5 → SIN DIRECCIÓN -1.1 (débil)
+   USDJPY: SIN DIRECCIÓN +0.8 → ALCISTA +2.8 (moderada)
+   GBPAUD: SIN DIRECCIÓN +1.6 → SIN DIRECCIÓN -0.2 (débil)
+   USDCHF: SIN DIRECCIÓN -0.7 → SIN DIRECCIÓN +0.9 (débil)
+   NZDUSD: BAJISTA -3.6 → BAJISTA -5.2 (fuerte)
+   EURGBP: BAJISTA -2.6 → SIN DIRECCIÓN -1.4 (débil)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 22.2 (+2.4%) — nerviosismo → favorece USD, JPY y CHF
+🏦 Bono EE. UU. 10A 5.02% (-5 pb hoy · +9 en 5 d) · curva 10A–3M +0.80 → resta apoyo al USD
+   5A 4.86% (-6 pb) · 30A 5.38% (-4 pb)
+💵 Índice dólar DXY 104.78 (-0.11%)
+🛢 Petróleo WTI 84.6 (+1.8%) · Brent 93.2 (+1.7%) → favorece al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Zelensky warns UK that Russia 'hates you'
+   🔻 New Yorkers march to honour immigrant chef killed in subway attack
+   🔻 Pakistan accuses India's spy agency of masterminding copper mine attack
+   📰 Democratic Senate leader Chuck Schumer will not seek re-election in 2028
+
+━━━ 🧭 TEMAS DE LA SEMANA ━━━
+   CPIs: USD (Jue)
+   Tasas: AUD (Mar) · NZD (Mié) · CAD (Mié) · USD (Mié) · CHF (Jue)
+   Bonos: US10A 5.02% (+9 pb en 5 d)
+   Crudo: WTI 84.6 (+2.7% en 5 d) ↑
+   VIX: 22.2 (+1.1% en 5 d)
+
+━━━ 🗓 AGENDA POR DÍA (días en GMT) ━━━
+LUNES 07/12
+🔶 08:30 COL (13:30 GMT) · EUR Discurso de banco central (cons - · prev -)
+
+MARTES 08/12
+⭐ 22:30 COL (03:30 GMT) · AUD Decisión de tasas (cons 4.85% · prev 4.85%)
+⭐ 22:30 COL (03:30 GMT) · AUD Decisión de tasas (cons - · prev -)
+🔶 23:30 COL (04:30 GMT) · AUD Discurso de banco central (cons - · prev -)
+
+MIÉRCOLES 09/12
+⭐ 20:00 COL (01:00 GMT) · NZD Decisión de tasas (cons 3.00% · prev 2.75%)
+⭐ 20:00 COL (01:00 GMT) · NZD Decisión de tasas (cons - · prev -)
+⭐ 20:00 COL (01:00 GMT) · NZD Decisión de tasas (cons - · prev -)
+🔶 21:00 COL (02:00 GMT) · NZD Discurso de banco central (cons - · prev -)
+⭐ 09:45 COL (14:45 GMT) · CAD Decisión de tasas (cons - · prev -)
+🔶 09:45 COL (14:45 GMT) · CAD Overnight Rate (cons 2.75% · prev 2.50%)
+🔶 10:30 COL (15:30 GMT) · CAD Discurso de banco central (cons - · prev -)
+⭐ 14:00 COL (19:00 GMT) · USD Decisión de la Fed (cons 4.25% · prev 4.00%)
+⭐ 14:00 COL (19:00 GMT) · USD Decisión de la Fed (cons - · prev -)
+⭐ 14:30 COL (19:30 GMT) · USD Decisión de la Fed (cons - · prev -)
+
+JUEVES 10/12
+⭐ 03:30 COL (08:30 GMT) · CHF Decisión de tasas (cons - · prev -)
+⭐ 03:30 COL (08:30 GMT) · CHF Decisión de tasas (cons 0.00% · prev 0.00%)
+🔶 04:00 COL (09:00 GMT) · CHF Discurso de banco central (cons - · prev -)
+⭐ 08:30 COL (13:30 GMT) · USD Inflación subyacente (IPC core) (cons 0.2% · prev 0.3%)
+⭐ 08:30 COL (13:30 GMT) · USD Inflación subyacente (IPC core) (cons 2.9% · prev 2.6%)
+⭐ 08:30 COL (13:30 GMT) · USD Inflación (IPC) (cons -0.1% · prev 0.4%)
+⭐ 08:30 COL (13:30 GMT) · USD Inflación (IPC) (cons 3.7% · prev 3.7%)
+
+VIERNES 11/12
+🔶 02:00 COL (07:00 GMT) · GBP PIB (cons 0.1% · prev 0.2%)
+
+📒 Registro: 70 setups cerrados · acierto 40% · +0.04R promedio.
+⚙️ Fuentes: calendario: ✅ 23 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 88 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
