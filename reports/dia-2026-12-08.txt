@@ -1,0 +1,60 @@
+📋 PLAN DEL DÍA — MARTES 08/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 08/12 06:09
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +4.8 · CHF +4.3
+🟡 JPY +2.0 · GBP +0.6
+🟠 AUD -0.3
+🔴 EUR -3.5 · NZD -4.0 · CAD -5.1
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · Decisión de la Fed Mié 14:00 ↑
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   NZD: titulares de riesgo -2.0 · Decisión de tasas Mar 20:00 ↑
+   CAD: PIB -0.3% vs pron -0.1% ❌ · Inflación (IPC) 1.8% vs pron 1.9% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. USDCAD → COMPRA · fuerte · calidad A
+   🟢 USD +4.8 vs 🔴 CAD -5.1
+2. EURUSD → VENTA · fuerte · calidad B
+   🔴 EUR -3.5 vs 🟢 USD +4.8
+3. EURJPY → VENTA · fuerte · calidad B
+   🔴 EUR -3.5 vs 🟡 JPY +2.0
+4. NZDUSD → VENTA · moderada
+   🔴 NZD -4.0 vs 🟢 USD +4.8
+5. GBPUSD → VENTA · moderada
+   🟡 GBP +0.6 vs 🟢 USD +4.8
+6. AUDUSD → VENTA · moderada
+   🟠 AUD -0.3 vs 🟢 USD +4.8
+Sin dirección clara: GBPJPY, AUDJPY, USDJPY, EURGBP, GBPAUD, USDCHF
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 07/12 03:44:
+Divisas:
+   🟠→🔴 CAD -2.2 → -5.1 (mercado (VIX/bonos/petróleo) -2.9)
+Pares:
+   USDCAD: ALCISTA +4.5 → ALCISTA +6.9 (fuerte)
+   AUDJPY: SIN DIRECCIÓN +0.1 → SIN DIRECCIÓN -1.7 (débil)
+   USDJPY: ALCISTA +2.8 → SIN DIRECCIÓN +1.4 (débil)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 22.5 (-3.4%) — nerviosismo → favorece USD, JPY y CHF
+🏦 Bono EE. UU. 10A 5.00% (-2 pb hoy · +8 en 5 d) · curva 10A–3M +0.77 → sin cambio relevante
+   5A 4.84% (-2 pb) · 30A 5.37% (-1 pb)
+💵 Índice dólar DXY 104.76 (+0.12%)
+🛢 Petróleo WTI 82.4 (+1.0%) · Brent 90.6 (+0.8%) → resta apoyo al CAD
+🌍 Tensión geopolítica alta:
+   🔻 North Koreans told to use app to donate for warships
+   🔻 Retail giant Woolworths websites down after new suspected cyber-attack
+   🔻 Warning ticket prices will rise if more budget airlines collapse
+   🔻 Business secretary warns against laws to slow AI development
+
+Sin eventos relevantes en este día: baja volatilidad esperada.
+
+📒 Registro: 71 setups cerrados · acierto 41% · +0.07R promedio.
+⚙️ Fuentes: calendario: ✅ 23 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 76 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
