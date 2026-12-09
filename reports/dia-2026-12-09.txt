@@ -1,0 +1,108 @@
+📋 PLAN DEL DÍA — MIÉRCOLES 09/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 09/12 06:52
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +6.9 · CHF +4.6
+🟡 JPY +2.9 · GBP +0.7
+🟠 AUD -0.4
+🔴 EUR -3.2 · CAD -5.2 · NZD -5.9
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: Decisión de la Fed Mié 14:00 ↑ ⚡ · PIB 4.3% vs pron 3.5% ✅
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   CAD: PIB -0.3% vs pron -0.1% ❌ · petróleo -2.0
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. USDCAD → COMPRA · muy fuerte · calidad A
+   🟢 USD +6.9 vs 🔴 CAD -5.2
+   14:45 GMT CAD Decisión de tasas: mayor que el consenso → VENTA · menor → COMPRA
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → COMPRA · menor → VENTA
+2. NZDUSD → VENTA · muy fuerte · calidad A
+   🔴 NZD -5.9 vs 🟢 USD +6.9
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+3. EURUSD → VENTA · muy fuerte · calidad A
+   🔴 EUR -3.2 vs 🟢 USD +6.9
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+4. AUDUSD → VENTA · fuerte · calidad A
+   🟠 AUD -0.4 vs 🟢 USD +6.9
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+5. GBPUSD → VENTA · fuerte · calidad B
+   🟡 GBP +0.7 vs 🟢 USD +6.9
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+   19:00 GMT USD Decisión de la Fed: mayor que el consenso → VENTA · menor → COMPRA
+6. EURJPY → VENTA · fuerte · calidad B
+   🔴 EUR -3.2 vs 🟡 JPY +2.9
+Sin dirección clara: USDCHF, AUDJPY, GBPAUD, EURGBP
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 08/12 06:10:
+Divisas:
+   🟢→🟢 USD +4.8 → +6.9 (datos por venir +3.0; mercado (VIX/bonos/petróleo) -0.9)
+   🔴→🔴 NZD -4.0 → -5.9 (datos por venir -2.0)
+Pares:
+   NZDUSD: BAJISTA -4.9 → BAJISTA -8.8 (muy fuerte)
+   AUDUSD: BAJISTA -4.1 → BAJISTA -6.3 (fuerte)
+   USDCAD: ALCISTA +6.9 → ALCISTA +9.1 (muy fuerte)
+   USDCHF: SIN DIRECCIÓN +0.5 → SIN DIRECCIÓN +2.3 (débil)
+   GBPUSD: BAJISTA -4.2 → BAJISTA -5.9 (fuerte)
+   EURUSD: BAJISTA -5.4 → BAJISTA -7.1 (muy fuerte)
+   USDJPY: SIN DIRECCIÓN +1.4 → ALCISTA +2.7 (moderada)
+   GBPJPY: SIN DIRECCIÓN -1.8 → BAJISTA -2.5 (moderada)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 22.6 (+3.8%) — nerviosismo → favorece USD, JPY y CHF
+🏦 Bono EE. UU. 10A 5.00% (+0 pb hoy · -5 en 5 d) · curva 10A–3M +0.76 → sin cambio relevante
+   5A 4.85% (+1 pb) · 30A 5.37% (+0 pb)
+💵 Índice dólar DXY 104.77 (+0.03%)
+🛢 Petróleo WTI 82.1 (-0.2%) · Brent 88.1 (-2.9%) → resta apoyo al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Iran in public shutdown over flu outbreak and gas shortages
+   🔻 Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine
+   🔻 Far right takes power in German state for first time since World War Two
+   🔻 World on borrowed time with AI safety, Microsoft warns
+
+━━━ SESIÓN NUEVA YORK (07:30–16:00 COL) ━━━
+⭐ PRIORIDAD MÁXIMA — CAD: Decisión de tasas
+   🕐 09:45 COL (14:45 GMT) · Consenso - · Previo -
+   Vigilar: Define el rendimiento de la divisa. Si la decisión ya estaba descontada (>85%), manda el tono de la conferencia.
+   ▲ Mayor que el consenso → CAD se FORTALECE · ▼ Menor → CAD se DEBILITA
+
+🔶 PRIORIDAD ALTA — CAD: Overnight Rate
+   🕐 09:45 COL (14:45 GMT) · Consenso 2.75% · Previo 2.50%
+   ▲ Mayor que el consenso → CAD se FORTALECE · ▼ Menor → CAD se DEBILITA
+
+🔶 PRIORIDAD ALTA — CAD: Discurso de banco central
+   🕐 10:30 COL (15:30 GMT) · Consenso - · Previo -
+   Vigilar: Puede cambiar las expectativas de tasas. Busca pistas sobre próximas subidas o bajadas. Tono duro = divisa sube.
+   ▲ Mayor que el consenso → CAD se FORTALECE · ▼ Menor → CAD se DEBILITA
+
+⭐ PRIORIDAD MÁXIMA — USD: Decisión de la Fed
+   🕐 14:00 COL (19:00 GMT) · Consenso 4.25% · Previo 4.00%
+   Vigilar: La Fed mueve al dólar y a todo el mercado. Manda el tono y las proyecciones, no solo la tasa.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+🔶 PRIORIDAD ALTA — USD: FOMC Economic Projections
+   🕐 14:00 COL (19:00 GMT) · Consenso - · Previo -
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+⭐ PRIORIDAD MÁXIMA — USD: Decisión de la Fed
+   🕐 14:00 COL (19:00 GMT) · Consenso - · Previo -
+   Vigilar: La Fed mueve al dólar y a todo el mercado. Manda el tono y las proyecciones, no solo la tasa.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+⭐ PRIORIDAD MÁXIMA — USD: Decisión de la Fed
+   🕐 14:30 COL (19:30 GMT) · Consenso - · Previo -
+   Vigilar: La Fed mueve al dólar y a todo el mercado. Manda el tono y las proyecciones, no solo la tasa.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+📒 Registro: 75 setups cerrados · acierto 39% · +0.03R promedio.
+⚙️ Fuentes: calendario: ✅ 23 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 87 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
