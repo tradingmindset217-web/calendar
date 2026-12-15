@@ -1,0 +1,58 @@
+📋 PLAN DEL DÍA — MARTES 15/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 15/12 14:46
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 JPY +5.9 · CHF +5.0
+🟡 GBP +2.8 · USD +1.5 · AUD +1.2
+🟠 EUR -0.8
+🔴 NZD -4.6 · CAD -6.3
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   JPY: titulares de riesgo +2.0 · Decisión de tasas Jue 22:30 ↑
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+   CAD: PIB -0.3% vs pron -0.1% ❌ · petróleo -2.0
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. EURJPY → VENTA · fuerte · calidad A
+   🟠 EUR -0.8 vs 🟢 JPY +5.9
+2. USDJPY → VENTA · fuerte
+   🟡 USD +1.5 vs 🟢 JPY +5.9
+3. USDCAD → COMPRA · moderada
+   🟡 USD +1.5 vs 🔴 CAD -6.3
+4. USDCHF → VENTA · moderada
+   🟡 USD +1.5 vs 🟢 CHF +5.0
+5. GBPJPY → VENTA · moderada
+   🟡 GBP +2.8 vs 🟢 JPY +5.9
+6. AUDJPY → VENTA · moderada
+   🟡 AUD +1.2 vs 🟢 JPY +5.9
+Sin dirección clara: NZDUSD, GBPAUD, GBPUSD, EURUSD, AUDUSD, EURGBP
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 14/12 09:40:
+Divisas:
+   Sin cambios relevantes.
+Pares:
+   Sin cambios relevantes.
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 24.5 (-0.5%) — nerviosismo → favorece USD, JPY y CHF
+🏦 Bono EE. UU. 10A 4.84% (-2 pb hoy · -17 en 5 d) · curva 10A–3M +0.57 → resta apoyo al USD
+   5A 4.67% (-4 pb) · 30A 5.24% (-0 pb)
+💵 Índice dólar DXY 105.75 (-0.16%)
+🛢 Petróleo WTI 76.2 (-1.8%) · Brent 81.9 (-3.4%) → resta apoyo al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Russia and Ukraine begin largest prisoner exchange of the war
+   🔻 South Africa's top court strikes down rape law in landmark ruling on consent
+   🔻 US star Dionne Warwick, 86, announces retirement from performing
+   🔻 Billionaire Warren Buffett leaves millions for longtime employees
+
+Sin eventos relevantes en este día: baja volatilidad esperada.
+
+📒 Registro: 82 setups cerrados · acierto 40% · +0.06R promedio.
+⚙️ Fuentes: calendario: ✅ 22 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 78 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
