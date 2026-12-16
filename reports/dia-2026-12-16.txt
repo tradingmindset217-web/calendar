@@ -1,0 +1,81 @@
+📋 PLAN DEL DÍA — MIÉRCOLES 16/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 16/12 06:52
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 JPY +5.8 · CHF +4.9
+🟡 AUD +1.3 · GBP +1.0
+🟠 USD -0.3 · EUR -0.9
+🔴 NZD -3.1 · CAD -5.9
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   JPY: titulares de riesgo +2.0 · Decisión de tasas Jue 22:30 ↑
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   NZD: PIB Mié 16:45 ↑ ⚡ · titulares de riesgo -2.0
+   CAD: PIB -0.3% vs pron -0.1% ❌ · petróleo -1.5
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. EURJPY → VENTA · fuerte · calidad A
+   🟠 EUR -0.9 vs 🟢 JPY +5.8
+2. USDCHF → VENTA · fuerte · calidad B
+   🟠 USD -0.3 vs 🟢 CHF +4.9
+   13:30 GMT USD Ventas minoristas: mayor que el consenso → COMPRA · menor → VENTA
+   13:30 GMT USD Ventas minoristas: mayor que el consenso → COMPRA · menor → VENTA
+3. USDJPY → VENTA · fuerte
+   🟠 USD -0.3 vs 🟢 JPY +5.8
+4. GBPJPY → VENTA · moderada
+   🟡 GBP +1.0 vs 🟢 JPY +5.8
+5. AUDJPY → VENTA · moderada
+   🟡 AUD +1.3 vs 🟢 JPY +5.8
+6. USDCAD → COMPRA · moderada
+   🟠 USD -0.3 vs 🔴 CAD -5.9
+Sin dirección clara: GBPUSD, AUDUSD, NZDUSD, EURGBP, EURUSD, GBPAUD
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 15/12 14:47:
+Divisas:
+   🟡→🟠 USD +1.5 → -0.3 (datos por venir -2.0)
+   🟡→🟡 GBP +2.8 → +1.0 (datos por venir -1.7)
+   🔴→🔴 NZD -4.6 → -3.1 (datos por venir +1.5)
+Pares:
+   USDCAD: ALCISTA +4.8 → ALCISTA +2.5 (moderada)
+   GBPAUD: SIN DIRECCIÓN +1.6 → SIN DIRECCIÓN -0.3 (débil)
+   USDCHF: BAJISTA -3.5 → BAJISTA -5.2 (fuerte)
+   GBPJPY: BAJISTA -3.1 → BAJISTA -4.8 (moderada)
+   EURGBP: SIN DIRECCIÓN -0.6 → SIN DIRECCIÓN +1.0 (débil)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 24.5 (-0.3%) — nerviosismo → favorece USD, JPY y CHF
+🏦 Bono EE. UU. 10A 4.86% (-2 pb hoy · -14 en 5 d) · curva 10A–3M +0.60 → resta apoyo al USD
+   5A 4.70% (-3 pb) · 30A 5.24% (-3 pb)
+💵 Índice dólar DXY 106.33 (+0.39%)
+🛢 Petróleo WTI 76.9 (+1.1%) · Brent 82.7 (-0.5%) → resta apoyo al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Rusia y Ucrania inician el mayor intercambio de prisioneros de la guerra
+   🔻 El Tribunal Supremo de Sudáfrica anula la ley sobre violación en un fallo histórico sobre el consentimiento
+   🔻 La estrella estadounidense Dionne Warwick, de 86 años, anuncia su retiro de la actuación
+   📰 La tasa de inflación del Reino Unido se mantiene en el 3,6%, ya que el combustible más barato compensa los mayores costos de los alimentos
+
+━━━ SESIÓN NUEVA YORK (07:30–16:00 COL) ━━━
+⭐ PRIORIDAD MÁXIMA — USD: Ventas minoristas
+   🕐 08:30 COL (13:30 GMT) · Consenso -0.1% · Previo 0.6%
+   Vigilar: Consumo, motor de la economía.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+🔶 PRIORIDAD ALTA — USD: Ventas minoristas
+   🕐 08:30 COL (13:30 GMT) · Consenso 0.0% · Previo 0.2%
+   Vigilar: Consumo, motor de la economía.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+━━━ SESIÓN CIERRE ESTADOUNIDENSE Y TRANSICIÓN A ASIA (16:00–19:00 COL) ━━━
+⭐ PRIORIDAD MÁXIMA — NZD: PIB
+   🕐 16:45 COL (21:45 GMT) · Consenso 0.5% · Previo 0.2%
+   Vigilar: Crecimiento de la economía. Revisa si es preliminar o final.
+   ▲ Mayor que el consenso → NZD se FORTALECE · ▼ Menor → NZD se DEBILITA
+
+📒 Registro: 83 setups cerrados · acierto 41% · +0.09R promedio.
+⚙️ Fuentes: calendario: ✅ 22 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 83 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
