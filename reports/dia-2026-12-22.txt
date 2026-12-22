@@ -1,0 +1,61 @@
+📋 PLAN DEL DÍA — MARTES 22/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 22/12 01:56
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +5.3
+🟡 CHF +1.8 · GBP +1.6 · AUD +1.1 · JPY +0.2
+🟠 CAD -1.2
+🔴 EUR -4.5 · NZD -4.8
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: Inflación PCE Mié 08:30 ↓ · rendimientos EE. UU. +1.6
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. NZDUSD → VENTA · fuerte
+   🔴 NZD -4.8 vs 🟢 USD +5.3
+2. EURUSD → VENTA · fuerte
+   🔴 EUR -4.5 vs 🟢 USD +5.3
+3. EURJPY → VENTA · moderada · calidad B
+   🔴 EUR -4.5 vs 🟡 JPY +0.2
+4. USDCAD → COMPRA · moderada
+   🟢 USD +5.3 vs 🟠 CAD -1.2
+5. GBPUSD → VENTA · moderada
+   🟡 GBP +1.6 vs 🟢 USD +5.3
+6. AUDUSD → VENTA · moderada
+   🟡 AUD +1.1 vs 🟢 USD +5.3
+Sin dirección clara: USDCHF, USDJPY, AUDJPY, GBPJPY, GBPAUD
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 21/12 01:00:
+Divisas:
+   🟢→🟢 USD +3.7 → +5.3 (mercado (VIX/bonos/petróleo) +1.6)
+Pares:
+   AUDUSD: SIN DIRECCIÓN -1.1 → BAJISTA -3.2 (moderada)
+   NZDUSD: BAJISTA -4.4 → BAJISTA -6.3 (fuerte)
+   GBPUSD: SIN DIRECCIÓN -1.7 → BAJISTA -3.3 (moderada)
+   USDCAD: SIN DIRECCIÓN +2.3 → ALCISTA +3.4 (moderada)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 17.0 (-2.2%) — normal
+🏦 Bono EE. UU. 10A 5.01% (+3 pb hoy · +15 en 5 d) · curva 10A–3M +0.71 → apoya al USD
+   5A 4.85% (+4 pb) · 30A 5.40% (+3 pb)
+💵 Índice dólar DXY 106.33 (+0.16%)
+🛢 Petróleo WTI 81.4 (-0.6%) · Brent 88.3 (-2.5%) → favorece al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Los ucranianos en la "ciudad atormentada" ven la vida trastornada por los ataques rusos
+   🔻 Los ataques israelíes en Gaza matan a siete personas, dicen funcionarios de salud, después de que Eisenkot se reuniera con la Junta de Paz
+   🔻 Los drones que transportan drogas dejan al Punjab de la India presa del miedo y la adicción
+   🔻 Ucrania dice que los ataques al puente de Crimea de Putin paralizaron el tráfico ferroviario
+
+Sin eventos relevantes en este día: baja volatilidad esperada.
+
+📒 Registro: 88 setups cerrados · acierto 41% · +0.07R promedio.
+⚙️ Fuentes: calendario: ✅ 6 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 86 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
