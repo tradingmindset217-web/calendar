@@ -1,0 +1,77 @@
+📋 PLAN DEL DÍA — MIÉRCOLES 23/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 23/12 01:25
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟡 USD +2.9 · CHF +1.8 · GBP +1.6 · AUD +1.1 · CAD +0.3 · JPY +0.2
+🔴 EUR -4.5 · NZD -4.7
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: Inflación PCE Mié 08:30 ↓ ⚡ · rendimientos EE. UU. +1.6
+   CHF: titulares de riesgo +2.0 · rendimientos EE. UU. -0.8
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. EURJPY → VENTA · moderada · calidad B
+   🔴 EUR -4.5 vs 🟡 JPY +0.2
+2. NZDUSD → VENTA · moderada
+   🔴 NZD -4.7 vs 🟡 USD +2.9
+3. EURUSD → VENTA · moderada
+   🔴 EUR -4.5 vs 🟡 USD +2.9
+4. EURGBP → VENTA · moderada
+   🔴 EUR -4.5 vs 🟡 GBP +1.6
+Sin dirección clara: USDCAD, AUDJPY, GBPJPY, GBPUSD, USDJPY, AUDUSD, GBPAUD, USDCHF
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 22/12 01:57:
+Divisas:
+   🟢→🟡 USD +5.3 → +2.9 (datos por venir -2.3)
+   🟠→🟡 CAD -1.2 → +0.3 (datos por venir +1.5)
+Pares:
+   AUDUSD: BAJISTA -3.2 → SIN DIRECCIÓN -0.9 (débil)
+   USDCHF: SIN DIRECCIÓN +2.5 → SIN DIRECCIÓN +0.2 (débil)
+   NZDUSD: BAJISTA -6.3 → BAJISTA -4.0 (moderada)
+   GBPUSD: BAJISTA -3.3 → SIN DIRECCIÓN -1.0 (débil)
+   EURUSD: BAJISTA -5.8 → BAJISTA -3.5 (moderada)
+   USDCAD: ALCISTA +3.4 → SIN DIRECCIÓN +2.2 (débil)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 17.0 (-2.2%) — normal
+🏦 Bono EE. UU. 10A 5.01% (+3 pb hoy · +15 en 5 d) · curva 10A–3M +0.71 → apoya al USD
+   5A 4.85% (+4 pb) · 30A 5.40% (+3 pb)
+💵 Índice dólar DXY 106.33 (+0.16%)
+🛢 Petróleo WTI 83.7 (-0.7%) · Brent 90.5 (-3.6%) → favorece al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
+   🔻 India-Bangladesh tensions simmer as Hasina signals bid to return
+   🔻 What we know about Ukraine's new ballistic missile
+   🔻 Houthis and Yemen government trade blame after strike kills 17
+
+━━━ SESIÓN NUEVA YORK (07:30–16:00 COL) ━━━
+⭐ PRIORIDAD MÁXIMA — CAD: PIB
+   🕐 08:30 COL (13:30 GMT) · Consenso 0.2% · Previo -0.3%
+   Vigilar: Crecimiento de la economía. Revisa si es preliminar o final.
+   ▲ Mayor que el consenso → CAD se FORTALECE · ▼ Menor → CAD se DEBILITA
+
+⭐ PRIORIDAD MÁXIMA — USD: Inflación PCE
+   🕐 08:30 COL (13:30 GMT) · Consenso 0.2% · Previo 0.3%
+   Vigilar: Inflación que prefiere la Fed. Alto = Fed más dura = USD sube.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+🔶 PRIORIDAD ALTA — USD: PIB
+   🕐 08:30 COL (13:30 GMT) · Consenso 4.3% · Previo 4.3%
+   Vigilar: Crecimiento de la economía. Revisa si es preliminar o final.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+🔹 PRIORIDAD MEDIA — USD: PIB
+   🕐 08:30 COL (13:30 GMT) · Consenso 1.9% · Previo 1.9%
+   Vigilar: Crecimiento de la economía. Revisa si es preliminar o final.
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+📒 Registro: 89 setups cerrados · acierto 40% · +0.06R promedio.
+⚙️ Fuentes: calendario: ✅ 6 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 85 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
