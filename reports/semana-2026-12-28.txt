@@ -1,0 +1,75 @@
+📆 PLAN SEMANAL — semana del 28/12 al 01/01
+Hora de Colombia (GMT entre paréntesis) · actualizado 28/12 02:09
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +3.9
+🟡 GBP +2.5 · CHF +1.5 · AUD +1.2
+🟠 JPY -0.0 · NZD -2.4
+🔴 EUR -3.4 · CAD -3.4
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · Empleo (NFP) 165K vs pron 65K ✅
+   GBP: Decisión de tasas 9-0-0 vs pron 7-0-2 ✅ · titulares de riesgo -1.0
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+   CAD: PIB -0.3% vs pron -0.1% ❌ · titulares de riesgo -1.0
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. EURUSD → VENTA · moderada · calidad B
+   🔴 EUR -3.4 vs 🟢 USD +3.9
+   19:00 GMT USD FOMC Meeting Minutes: mayor que el consenso → VENTA · menor → COMPRA
+2. USDCAD → COMPRA · moderada · calidad B
+   🟢 USD +3.9 vs 🔴 CAD -3.4
+   19:00 GMT USD FOMC Meeting Minutes: mayor que el consenso → COMPRA · menor → VENTA
+3. NZDUSD → VENTA · moderada · calidad B
+   🟠 NZD -2.4 vs 🟢 USD +3.9
+   19:00 GMT USD FOMC Meeting Minutes: mayor que el consenso → VENTA · menor → COMPRA
+4. USDJPY → COMPRA · moderada
+   🟢 USD +3.9 vs 🟠 JPY -0.0
+5. AUDJPY → COMPRA · moderada
+   🟡 AUD +1.2 vs 🟠 JPY -0.0
+6. EURJPY → VENTA · moderada
+   🔴 EUR -3.4 vs 🟠 JPY -0.0
+Sin dirección clara: USDCHF, AUDUSD, GBPUSD, GBPAUD
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 24/12 01:35:
+Divisas:
+   🟡→🟠 JPY +2.8 → -0.0 (datos por venir -3.1)
+   🔴→🟠 NZD -3.5 → -2.4 (datos publicados +0.9)
+   🔴→🔴 CAD -4.5 → -3.4 (mercado (VIX/bonos/petróleo) +1.0)
+Pares:
+   AUDJPY: SIN DIRECCIÓN -0.1 → ALCISTA +3.2 (moderada)
+   GBPJPY: SIN DIRECCIÓN -0.2 → ALCISTA +2.8 (moderada)
+   EURJPY: BAJISTA -5.7 → BAJISTA -2.9 (moderada)
+   USDJPY: SIN DIRECCIÓN +1.1 → ALCISTA +3.2 (moderada)
+   USDCAD: ALCISTA +6.2 → ALCISTA +4.3 (moderada)
+   USDCHF: ALCISTA +3.5 → SIN DIRECCIÓN +2.4 (débil)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 14.8 (-5.5%) — calma → favorece AUD, NZD y CAD
+🏦 Bono EE. UU. 10A 5.03% (+0 pb hoy · +6 en 5 d) · curva 10A–3M +0.70 → sin cambio relevante
+   5A 4.86% (-1 pb) · 30A 5.43% (+1 pb)
+💵 Índice dólar DXY 106.26 (+0.19%)
+🛢 Petróleo WTI 81.2 (+0.3%) · Brent 88.4 (-2.6%) → sin cambio relevante
+🌍 Tensión geopolítica alta:
+   🔻 Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles
+   📰 Serbia's student-led movement declares victory in presidential election
+   🔻 Funeral held for Hezbollah commander killed in Israeli strike
+   🔻 Record Himalayan snow and rain raises threat of avalanches and landslides
+
+━━━ 🧭 TEMAS DE LA SEMANA ━━━
+   Bonos: US10A 5.03% (+6 pb en 5 d)
+   Crudo: WTI 81.2 (-0.1% en 5 d) ↓
+   VIX: 14.8 (-27.3% en 5 d)
+
+━━━ 🗓 AGENDA POR DÍA (días en GMT) ━━━
+MIÉRCOLES 30/12
+🔶 14:00 COL (19:00 GMT) · USD FOMC Meeting Minutes (cons - · prev -)
+
+📒 Registro: 94 setups cerrados · acierto 38% · +0.00R promedio.
+⚙️ Fuentes: calendario: ✅ 1 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 73 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
