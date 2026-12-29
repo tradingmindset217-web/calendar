@@ -1,0 +1,58 @@
+📋 PLAN DEL DÍA — MARTES 29/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 29/12 02:34
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +4.5
+🟡 GBP +2.4 · CHF +1.4 · AUD +1.1 · JPY +0.1
+🟠 NZD -2.4
+🔴 EUR -3.4 · CAD -3.5
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · titulares de riesgo +1.0
+   GBP: Decisión de tasas 9-0-0 vs pron 7-0-2 ✅ · titulares de riesgo -1.0
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+   CAD: PIB -0.3% vs pron -0.1% ❌ · titulares de riesgo -1.0
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. EURUSD → VENTA · moderada · calidad B
+   🔴 EUR -3.4 vs 🟢 USD +4.5
+2. USDCAD → COMPRA · moderada · calidad B
+   🟢 USD +4.5 vs 🔴 CAD -3.5
+3. NZDUSD → VENTA · moderada · calidad B
+   🟠 NZD -2.4 vs 🟢 USD +4.5
+4. USDJPY → COMPRA · moderada · calidad B
+   🟢 USD +4.5 vs 🟡 JPY +0.1
+5. USDCHF → COMPRA · moderada
+   🟢 USD +4.5 vs 🟡 CHF +1.4
+6. EURJPY → VENTA · moderada
+   🔴 EUR -3.4 vs 🟡 JPY +0.1
+Sin dirección clara: AUDUSD, GBPUSD, GBPAUD
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 28/12 02:09:
+Divisas:
+   Sin cambios relevantes.
+Pares:
+   USDCHF: SIN DIRECCIÓN +2.4 → ALCISTA +3.1 (moderada)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 15.4 (+4.1%) — calma → favorece AUD, NZD y CAD
+🏦 Bono EE. UU. 10A 5.04% (+1 pb hoy · +6 en 5 d) · curva 10A–3M +0.73 → apoya al USD
+   5A 4.87% (+1 pb) · 30A 5.44% (+1 pb)
+💵 Índice dólar DXY 106.46 (+0.05%)
+🛢 Petróleo WTI 80.8 (+1.1%) · Brent 88.8 (-1.5%) → sin cambio relevante
+🌍 Tensión geopolítica alta:
+   🔻 Democrats push war powers measure after Trump's strikes on Cuba
+   🔻 Putin admits Russian cruise missile entered Finnish airspace
+   🔻 UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
+   📰 Serbia's student-led movement declares victory in presidential election
+
+Sin eventos relevantes en este día: baja volatilidad esperada.
+
+📒 Registro: 94 setups cerrados · acierto 38% · +0.00R promedio.
+⚙️ Fuentes: calendario: ✅ 1 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 73 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
