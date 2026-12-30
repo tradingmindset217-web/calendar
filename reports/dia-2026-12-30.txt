@@ -1,0 +1,68 @@
+📋 PLAN DEL DÍA — MIÉRCOLES 30/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 30/12 02:01
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +4.9
+🟡 GBP +2.6 · CHF +1.4 · JPY +0.8 · AUD +0.4
+🟠 NZD -2.5
+🔴 EUR -3.0 · CAD -5.4
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · titulares de riesgo +1.0
+   GBP: Decisión de tasas 9-0-0 vs pron 7-0-2 ✅ · titulares de riesgo -1.0
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+   CAD: petróleo -2.0 · PIB -0.3% vs pron -0.1% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. USDCAD → COMPRA · muy fuerte · calidad A
+   🟢 USD +4.9 vs 🔴 CAD -5.4
+   19:00 GMT USD FOMC Meeting Minutes: mayor que el consenso → COMPRA · menor → VENTA
+2. NZDUSD → VENTA · fuerte · calidad B
+   🟠 NZD -2.5 vs 🟢 USD +4.9
+   19:00 GMT USD FOMC Meeting Minutes: mayor que el consenso → VENTA · menor → COMPRA
+3. EURUSD → VENTA · moderada · calidad B
+   🔴 EUR -3.0 vs 🟢 USD +4.9
+   19:00 GMT USD FOMC Meeting Minutes: mayor que el consenso → VENTA · menor → COMPRA
+4. USDJPY → COMPRA · moderada · calidad B
+   🟢 USD +4.9 vs 🟡 JPY +0.8
+   19:00 GMT USD FOMC Meeting Minutes: mayor que el consenso → COMPRA · menor → VENTA
+5. AUDUSD → VENTA · moderada
+   🟡 AUD +0.4 vs 🟢 USD +4.9
+6. USDCHF → COMPRA · moderada
+   🟢 USD +4.9 vs 🟡 CHF +1.4
+Sin dirección clara: GBPUSD, GBPJPY, GBPAUD, AUDJPY
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 29/12 02:35:
+Divisas:
+   🔴→🔴 CAD -3.5 → -5.4 (mercado (VIX/bonos/petróleo) -2.1)
+Pares:
+   USDCAD: ALCISTA +4.9 → ALCISTA +7.5 (muy fuerte)
+   AUDJPY: ALCISTA +3.0 → SIN DIRECCIÓN +1.6 (débil)
+   AUDUSD: SIN DIRECCIÓN -2.4 → BAJISTA -3.5 (moderada)
+   GBPJPY: ALCISTA +2.9 → SIN DIRECCIÓN +2.3 (débil)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 15.6 (+0.8%) — calma → favorece AUD, NZD y CAD
+🏦 Bono EE. UU. 10A 5.06% (+3 pb hoy · +5 en 5 d) · curva 10A–3M +0.74 → apoya al USD
+   5A 4.90% (+3 pb) · 30A 5.46% (+2 pb)
+💵 Índice dólar DXY 106.81 (+0.00%)
+🛢 Petróleo WTI 78.2 (-0.9%) · Brent 86.3 (-3.5%) → resta apoyo al CAD
+🌍 Tensión geopolítica alta:
+   🔻 Cubans tell of anxiety and fears over what could follow US strikes
+   🔻 Democrats push war powers measure after Trump's strikes on Cuba
+   📰 Serbia's student-led movement declares victory in presidential election
+   🔻 UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
+
+━━━ SESIÓN NUEVA YORK (07:30–16:00 COL) ━━━
+⭐ PRIORIDAD MÁXIMA — USD: FOMC Meeting Minutes
+   🕐 14:00 COL (19:00 GMT) · Consenso - · Previo -
+   ▲ Mayor que el consenso → USD se FORTALECE · ▼ Menor → USD se DEBILITA
+
+📒 Registro: 98 setups cerrados · acierto 40% · +0.05R promedio.
+⚙️ Fuentes: calendario: ✅ 1 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 79 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
