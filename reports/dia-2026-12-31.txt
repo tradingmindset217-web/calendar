@@ -1,0 +1,60 @@
+📋 PLAN DEL DÍA — JUEVES 31/12
+Hora de Colombia (GMT entre paréntesis) · actualizado 31/12 02:05
+
+⚠️ No pude leer los datos reales de ForexFactory: ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403). La fuerza usa solo consensos y el historial.
+
+━━━ 🚦 FUERZA DE LAS DIVISAS ━━━
+🟢 USD +5.4
+🟡 CHF +2.4 · GBP +1.9 · JPY +0.8 · AUD +0.3
+🟠 CAD -2.6
+🔴 NZD -3.3 · EUR -3.8
+(🟢 fuerte · 🟡 algo fuerte · 🟠 algo débil · 🔴 débil)
+
+Por qué:
+   USD: PIB 4.3% vs pron 3.5% ✅ · titulares de riesgo +1.0
+   CHF: titulares de riesgo +2.0 · Inflación (IPC) 0.2% vs pron 0.0% ✅
+   NZD: titulares de riesgo -2.0 · Tasa de desempleo 5.7% vs pron 5.5% ❌
+   EUR: Inflación subyacente (IPC core) 2.4% vs pron 2.6% ❌ · Inflación (IPC) 3.7% vs pron 3.8% ❌
+
+━━━ 🎯 PARES — DIRECCIÓN FUNDAMENTAL ━━━
+1. NZDUSD → VENTA · fuerte · calidad A
+   🔴 NZD -3.3 vs 🟢 USD +5.4
+2. EURUSD → VENTA · fuerte · calidad A
+   🔴 EUR -3.8 vs 🟢 USD +5.4
+3. USDCAD → COMPRA · fuerte · calidad B
+   🟢 USD +5.4 vs 🟠 CAD -2.6
+4. EURJPY → VENTA · moderada · calidad B
+   🔴 EUR -3.8 vs 🟡 JPY +0.8
+5. USDJPY → COMPRA · moderada · calidad B
+   🟢 USD +5.4 vs 🟡 JPY +0.8
+6. AUDUSD → VENTA · moderada
+   🟡 AUD +0.3 vs 🟢 USD +5.4
+Sin dirección clara: GBPJPY, GBPAUD, AUDJPY
+
+━━━ 🔄 CAMBIOS RESPECTO AL PLAN ANTERIOR ━━━
+Frente al plan del 30/12 02:02:
+Divisas:
+   🔴→🟠 CAD -5.4 → -2.6 (mercado (VIX/bonos/petróleo) +2.8)
+   🟡→🟡 CHF +1.4 → +2.4 (mercado (VIX/bonos/petróleo) +1.1)
+Pares:
+   USDCAD: ALCISTA +7.5 → ALCISTA +5.2 (fuerte)
+   GBPUSD: SIN DIRECCIÓN -2.3 → BAJISTA -3.5 (moderada)
+
+━━━ 🌍 CONTEXTO DE MERCADO ━━━
+😨 VIX 16.8 (+8.2%) — normal
+🏦 Bono EE. UU. 10A 5.06% (-1 pb hoy · +5 en 5 d) · curva 10A–3M +0.75 → sin cambio relevante
+   5A 4.87% (-3 pb) · 30A 5.47% (+1 pb)
+💵 Índice dólar DXY 107.05 (+0.04%)
+🛢 Petróleo WTI 79.4 (+4.0%) · Brent 87.5 (+0.6%) → favorece al CAD
+🌍 Tensión geopolítica alta:
+   🟢 New year ceasefire between Russia and Ukraine appears to hold
+   🔻 Woolworths says cyber-attack cost the Australian supermarket giant $647m
+   🔻 Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack
+   🔻 Al Jazeera cameraman killed in drone strike on hotel in Sudan
+
+Sin eventos relevantes en este día: baja volatilidad esperada.
+
+📒 Registro: 100 setups cerrados · acierto 40% · +0.06R promedio.
+⚙️ Fuentes: calendario: ✅ 1 eventos relevantes | ForexFactory (dato real): ❌ bloqueado o sin acceso (HTTP 403 / cloudscraper HTTP 403) | mercado: ✅ 8/8 series (VIX, bonos, DXY, petróleo) | titulares: ✅ 77 titulares leídos
+
+⚠️ Reglas: no operes 15 min antes de un dato ⭐/🔶 · espera la vela de 5 min tras el dato · stop más allá de la vela del dato y objetivo 1:2 · riesgo máximo 1%. Es información, no asesoría financiera.
